@@ -1,6 +1,8 @@
 <?php
   include('connect.php');
 
+  // SHIvam Kumar SAhu
+
   if(isset($_POST['formSubmit'])){
     $name = $_POST['name'];
     $image = $_FILES['image']['name'];
